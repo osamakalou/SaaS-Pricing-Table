@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaaS Pricing Table</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="pricing-wrapper">
+    <!-- عنصر التحكم الرئيسي (Checkbox Hack) -->
+    <input type="checkbox" id="billing-toggle" class="billing-checkbox" aria-label="التبديل بين الدفع الشهري والسنوي" />
+
+    <header class="pricing-header">
+      <span class="badge">خطط مرنة تناسب الجميع</span>
+      <h1>اختر الباقة المناسبة لك</h1>
+      <p>بدّل بين الفوترة الشهرية والسنوية ووفّر حتى 20% على الاشتراك السنوي بدون أي تعقيد.</p>
+
+      <!-- زر التبديل (Toggle Switch) -->
+      <div class="toggle-container">
+        <span class="billing-label label-monthly">شهري</span>
+        <label for="billing-toggle" class="toggle-switch">
+          <span class="toggle-knob"></span>
+        </label>
+        <span class="billing-label label-yearly">
+          سنوي
+          <em class="discount-pill">وفّر 20%</em>
+        </span>
+      </div>
+    </header>
+
+    <!-- شبكة الباقات الثلاث -->
+    <section class="pricing-grid" aria-label="باقات الاشتراك">
+      <!-- 1. الباقة الأساسية -->
+      <article class="pricing-card">
+        <div class="card-top">
+          <h2>أساسية</h2>
+          <p class="card-desc">مثالية للأفراد والمشاريع الناشئة في بدايتها.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price price-monthly">19</span>
+            <span class="price price-yearly">15</span>
+            <span class="period period-monthly">/ شهرياً</span>
+            <span class="period period-yearly">/ شهرياً (يُدفع سنوياً)</span>
+          </div>
+          <p class="billing-note note-monthly">فوترة شهرية مرنة</p>
+          <p class="billing-note note-yearly">الإجمالي السنوي: $180 بدلاً من $228</p>
+        </div>
+
+        <ul class="features-list">
+          <li>✓ حتى 3 مشاريع نشطة</li>
+          <li>✓ مساحة تخزين 10 جيجابايت</li>
+          <li>✓ تقارير أداء أساسية</li>
+          <li>✓ دعم فني عبر البريد الإلكتروني</li>
+        </ul>
+
+        <a href="#choose-basic" class="cta-btn">ابدأ بالباقة الأساسية</a>
+      </article>
+
+      <!-- 2. الباقة الاحترافية (الباقة الوسطى المبرزة) -->
+      <article class="pricing-card pricing-card--featured">
+        <div class="popular-tag">الأكثر طلباً</div>
+        <div class="card-top">
+          <h2>احترافية</h2>
+          <p class="card-desc">مصممة للفرق والمشاريع المتنامية التي تحتاج سرعة وأدوات متقدمة.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price price-monthly">49</span>
+            <span class="price price-yearly">39</span>
+            <span class="period period-monthly">/ شهرياً</span>
+            <span class="period period-yearly">/ شهرياً (يُدفع سنوياً)</span>
+          </div>
+          <p class="billing-note note-monthly">فوترة شهرية مرنة</p>
+          <p class="billing-note note-yearly">الإجمالي السنوي: $468 بدلاً من $588</p>
+        </div>
+
+        <ul class="features-list">
+          <li>✓ حتى 25 مشروعاً نشطاً</li>
+          <li>✓ مساحة تخزين 100 جيجابايت</li>
+          <li>✓ تحليلات متقدمة وتصدير فوري</li>
+          <li>✓ دعم فني ذو أولوية على مدار الساعة</li>
+        </ul>
+
+        <a href="#choose-pro" class="cta-btn cta-btn--featured">اشترك في الباقة الاحترافية</a>
+      </article>
+
+      <!-- 3. الباقة المتقدمة -->
+      <article class="pricing-card">
+        <div class="card-top">
+            <h2>متقدمة</h2>
+          <p class="card-desc">حلول شاملة للشركات والمؤسسات ذات المتطلبات العالية.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price price-monthly">99</span>
+            <span class="price price-yearly">79</span>
+            <span class="period period-monthly">/ شهرياً</span>
+            <span class="period period-yearly">/ شهرياً (يُدفع سنوياً)</span>
+          </div>
+          <p class="billing-note note-monthly">فوترة شهرية مرنة</p>
+          <p class="billing-note note-yearly">الإجمالي السنوي: $948 بدلاً من $1,188</p>
+        </div>
+
+        <ul class="features-list">
+          <li>✓ مشاريع غير محدودة</li>
+          <li>✓ مساحة تخزين 1 تيرابايت</li>
+          <li>✓ صلاحيات فريق متقدمة وواجهة API</li>
+          <li>✓ مدير حساب مخصص ودعم مباشر</li>
+        </ul>
+
+        <a href="#choose-enterprise" class="cta-btn">ابدأ بالباقة المتقدمة</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
